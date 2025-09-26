@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Cadel",
+    "cognome": "Evans",
+    "ordini": [
+      {
+        "id": "6a1a70f9-861f-412f-b60d-8fa0bf1403cf",
+        "numeroTavolo": 2,
+        "prodotti": [
+          {
+            "nome": "Acqua Naturale",
+            "prezzo": 1,
+            "ingredienti": []
+          }
+        ]
+      }
+    ],
+    "codice": 1
+  }
+]
