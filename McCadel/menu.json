@@ -4,7 +4,21 @@
     "Prodotti": [
       {
         "Nome": "Bruschetta",
-        "Prezzo": 4.5
+        "Prezzo": 4.5,
+        "Ingredienti": [
+          {
+            "Nome": "Pane",
+            "Quantita": 1
+          },
+          {
+            "Nome": "Pomodoro",
+            "Quantita": 1
+          },
+          {
+            "Nome": "Basilico",
+            "Quantita": 1
+          }
+        ]
       },
       {
         "Nome": "Caprese",
@@ -43,7 +57,17 @@
     "Prodotti": [
       {
         "Nome": "Tiramisù",
-        "Prezzo": 4.0
+        "Prezzo": 4.0,
+        "Ingredienti": [
+          {
+            "Nome": "Uova",
+            "Quantita": 2
+          },
+          {
+            "Nome": "Caffè",
+            "Quantita": 1
+          }
+        ]
       },
       {
         "Nome": "Panna Cotta",
@@ -56,11 +80,23 @@
     "Prodotti": [
       {
         "Nome": "Acqua Naturale",
-        "Prezzo": 1.0
+        "Prezzo": 1.0,
+        "Ingredienti": [
+          {
+            "Nome": "Acqua",
+            "Quantita": 1
+          }
+        ]
       },
       {
         "Nome": "Coca Cola",
-        "Prezzo": 2.0
+        "Prezzo": 2.0,
+        "Ingredienti": [
+          {
+            "Nome": "Coca cola",
+            "Quantita": 1
+          }
+        ]
       }
     ]
   }

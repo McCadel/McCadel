@@ -153,21 +153,31 @@ namespace McCadel
                 {
                     Cliente clienteSelezionato = (Cliente)ccliente.SelectedItem;
                     Ristorante ristoranteSelezionato = (Ristorante)cristorante.SelectedItem;
-                    Ordine o = new Ordine(tavolo, this.carrello);
-                    clienteSelezionato.Ordini.Add(o);
-                    if (!ristoranteSelezionato.Clienti.Any(c => c.Codice == clienteSelezionato.Codice))
+                    Ordine ordine = new Ordine(tavolo, this.carrello);
+                    //
+                    if (!ristoranteSelezionato.Magazzino.OrdinaOrdine(ordine))
                     {
-                        ristoranteSelezionato.Clienti.Add(clienteSelezionato);
+                        MessageBox.Show("Error", "Ingredienti mancanti nel magazzino", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    }
+                    else
+                    {
+                        clienteSelezionato.Ordini.Add(ordine);
+                        if (!ristoranteSelezionato.Clienti.Any(c => c.Codice == clienteSelezionato.Codice))
+                        {
+                            ristoranteSelezionato.Clienti.Add(clienteSelezionato);
+                        }
+
+
+
+                        //Salva i dati usando DataManager
+                        DataManager dataManager = new DataManager();
+                        await dataManager.SalvaClienteAsync(clienteSelezionato);
+                        await dataManager.SalvaRistoranteAsync(ristoranteSelezionato);
+
+                        MessageBox.Show("Ordine inviato!", "Confermato", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     }
 
-
-
-                    //Salva i dati usando DataManager
-                    DataManager dataManager = new DataManager();
-                    await dataManager.SalvaClienteAsync(clienteSelezionato);
-                    await dataManager.SalvaRistoranteAsync(ristoranteSelezionato);
-
-                    MessageBox.Show("Ordine inviato!", "Confermato", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    
                     this.carrello = new List<Prodotto>();
                     this.Close();
                 }

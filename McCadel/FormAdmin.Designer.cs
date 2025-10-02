@@ -12,13 +12,18 @@ namespace WinFormsRistorante
         {
             dgvDipendenti = new DataGridView();
             btnAggiungiDipendente = new Button();
+            dgvMagazzino = new DataGridView();
+            btAggiungi1 = new DataGridViewButtonColumn();
             ((System.ComponentModel.ISupportInitialize)dgvDipendenti).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvMagazzino).BeginInit();
             SuspendLayout();
             // 
             // dgvDipendenti
             // 
+            dgvDipendenti.ColumnHeadersHeight = 29;
             dgvDipendenti.Location = new Point(12, 12);
             dgvDipendenti.Name = "dgvDipendenti";
+            dgvDipendenti.RowHeadersWidth = 51;
             dgvDipendenti.Size = new Size(560, 250);
             dgvDipendenti.TabIndex = 0;
             dgvDipendenti.CellContentClick += DgvDipendenti_CellContentClick;
@@ -32,16 +37,39 @@ namespace WinFormsRistorante
             btnAggiungiDipendente.Text = "Aggiungi Dipendente";
             btnAggiungiDipendente.Click += btnAggiungiDipendente_Click;
             // 
+            // dgvMagazzino
+            // 
+            dgvMagazzino.ColumnHeadersHeight = 29;
+            dgvMagazzino.Columns.AddRange(new DataGridViewColumn[] { btAggiungi1 });
+            dgvMagazzino.Location = new Point(722, 12);
+            dgvMagazzino.Name = "dgvMagazzino";
+            dgvMagazzino.RowHeadersWidth = 51;
+            dgvMagazzino.Size = new Size(560, 250);
+            dgvMagazzino.TabIndex = 2;
+            dgvMagazzino.CellContentClick += dgvMagazzino_CellContentClick;
+            // 
+            // btAggiungi1
+            // 
+            btAggiungi1.HeaderText = "Aggiungi 1";
+            btAggiungi1.MinimumWidth = 6;
+            btAggiungi1.Name = "btAggiungi1";
+            btAggiungi1.Text = "Aggiungi";
+            btAggiungi1.Width = 125;
+            // 
             // FormAdmin
             // 
-            ClientSize = new Size(600, 350);
+            ClientSize = new Size(1359, 363);
+            Controls.Add(dgvMagazzino);
             Controls.Add(dgvDipendenti);
             Controls.Add(btnAggiungiDipendente);
             Name = "FormAdmin";
-            Text = "Amministrazione Dipendenti";
+            Text = "Amministrazione";
             Load += FormAdmin_Load;
             ((System.ComponentModel.ISupportInitialize)dgvDipendenti).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvMagazzino).EndInit();
             ResumeLayout(false);
         }
+        private DataGridView dgvMagazzino;
+        private DataGridViewButtonColumn btAggiungi1;
     }
 }

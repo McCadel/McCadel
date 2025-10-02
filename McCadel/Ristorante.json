@@ -19,10 +19,321 @@
                 "ingredienti": []
               }
             ]
+          },
+          {
+            "id": "f71b9a4e-96fa-423e-a318-3bf46892894f",
+            "numeroTavolo": 34,
+            "prodotti": [
+              {
+                "nome": "Bruschetta",
+                "prezzo": 4.5,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "51348de3-0d24-4894-b47b-a988ff5e6571",
+            "numeroTavolo": 21,
+            "prodotti": [
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "bfc0e941-bfe8-4202-b280-faf1e396d5e8",
+            "numeroTavolo": 23,
+            "prodotti": [
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "f3ef49de-6f90-4515-a9ef-f60bc27e7618",
+            "numeroTavolo": 34,
+            "prodotti": [
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "2f801ecb-5a65-4213-8c32-040a972554ef",
+            "numeroTavolo": 32,
+            "prodotti": [
+              {
+                "nome": "Lasagna",
+                "prezzo": 8.5,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "3bf037fd-9976-4da9-b221-4153c95badeb",
+            "numeroTavolo": 12,
+            "prodotti": [
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "249be2ef-c831-430a-9daa-280c4db3e896",
+            "numeroTavolo": 12,
+            "prodotti": [
+              {
+                "nome": "Cotoletta alla Milanese",
+                "prezzo": 10,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "96b92857-4caa-44d3-a5fa-926e5946b2c3",
+            "numeroTavolo": 3,
+            "prodotti": [
+              {
+                "nome": "Cotoletta alla Milanese",
+                "prezzo": 10,
+                "ingredienti": []
+              },
+              {
+                "nome": "Cotoletta alla Milanese",
+                "prezzo": 10,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "9d70fcf2-dafa-43bc-9ff5-78429703a914",
+            "numeroTavolo": 12,
+            "prodotti": [
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": []
+              }
+            ]
+          },
+          {
+            "id": "d5ee46b8-3c24-4ae1-b93f-d700ba1d630b",
+            "numeroTavolo": 12,
+            "prodotti": [
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": [
+                  {
+                    "nome": "Acqua",
+                    "quantita": 1
+                  }
+                ]
+              },
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": [
+                  {
+                    "nome": "Acqua",
+                    "quantita": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "e22e1225-5ff0-451e-b547-1b74eaa45e8e",
+            "numeroTavolo": 12,
+            "prodotti": [
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": [
+                  {
+                    "nome": "Acqua",
+                    "quantita": 1
+                  }
+                ]
+              },
+              {
+                "nome": "Coca Cola",
+                "prezzo": 2,
+                "ingredienti": [
+                  {
+                    "nome": "Coca cola",
+                    "quantita": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "79a10e32-40a3-47fe-8876-5479651d5fcb",
+            "numeroTavolo": 12,
+            "prodotti": [
+              {
+                "nome": "Acqua Naturale",
+                "prezzo": 1,
+                "ingredienti": [
+                  {
+                    "nome": "Acqua",
+                    "quantita": 1
+                  }
+                ]
+              },
+              {
+                "nome": "Coca Cola",
+                "prezzo": 2,
+                "ingredienti": [
+                  {
+                    "nome": "Coca cola",
+                    "quantita": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "codice": 1
       }
-    ]
+    ],
+    "magazzino": {
+      "ingredienti": [
+        {
+          "nome": "Coca cola",
+          "quantita": 15
+        },
+        {
+          "nome": "Fanta",
+          "quantita": 10
+        },
+        {
+          "nome": "Carne",
+          "quantita": 10
+        },
+        {
+          "nome": "Insalata",
+          "quantita": 10
+        },
+        {
+          "nome": "Pomodoro",
+          "quantita": 10
+        },
+        {
+          "nome": "Maionese",
+          "quantita": 30
+        },
+        {
+          "nome": "Formaggio",
+          "quantita": 10
+        },
+        {
+          "nome": "Patatine",
+          "quantita": 10
+        },
+        {
+          "nome": "Nuggets",
+          "quantita": 10
+        },
+        {
+          "nome": "Acqua",
+          "quantita": 47
+        },
+        {
+          "nome": "Pane",
+          "quantita": 20
+        },
+        {
+          "nome": "Pasta",
+          "quantita": 20
+        },
+        {
+          "nome": "Uova",
+          "quantita": 30
+        },
+        {
+          "nome": "Basilico",
+          "quantita": 15
+        },
+        {
+          "nome": "Caff\u00E8",
+          "quantita": 25
+        }
+      ]
+    }
   }
 ]

@@ -1,20 +1,25 @@
-﻿namespace ClassLibraryMcCadel
+﻿using System.Text.Json.Serialization;
+
+namespace ClassLibraryMcCadel
 {
-    public class Magazzino(Ristorante ristorante)
+    public class Magazzino
     {
         static private Magazzino? magazzino;
-        public Ristorante Ristorante { get; set; } = ristorante;
         public List<Prodotto>? Prodotti { get; set; } = null;
 
-        private List<Ingrediente> Ingredienti { get; set; } = [];
+        public List<Ingrediente> Ingredienti { get; set; } = [];
 
 
-        public Magazzino(Ristorante ristorante, List<Ingrediente> ingredienti) : this(ristorante)
+        public Magazzino()
+        {
+            Ingredienti = Ingrediente.GetData();
+        }
+        public Magazzino(List<Ingrediente> ingredienti)
         {
             this.Ingredienti = ingredienti;
         }
 
-        public Magazzino(Ristorante ristorante, List<Prodotto> prodotti, List<Ingrediente> ingredienti) : this(ristorante)
+        public Magazzino(List<Prodotto> prodotti, List<Ingrediente> ingredienti)
         {
             Prodotti = prodotti;
             this.Ingredienti = ingredienti;
@@ -177,6 +182,7 @@
                 // Altrimenti, aggiungo il nuovo ingrediente al magazzino
                 Ingredienti.Add(ingrediente);
             }
+            SaveDataToJson();
         }
 
         /**
@@ -194,22 +200,18 @@
 
         public override string ToString()
         {
-            string stringa = "Magazzino del ristorante " + Ristorante.Nome + ":\n";
+            string stringa = "Magazzino:\n";
             foreach (Ingrediente ingrediente in Ingredienti)
             {
                 stringa += "- " + ingrediente + "\n";
             }
             return stringa;
         }
-        static private Magazzino GetSampleData()
-        {
-            return new Magazzino(Ristorante.GetData()[0], Ingrediente.GetData());
-        }
         static public Magazzino GetData()
         {
             if (magazzino == null)
             {
-                magazzino = GetSampleData();
+                magazzino = new Magazzino(Ingrediente.GetData());
             }
             return magazzino;
         }

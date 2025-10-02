@@ -10,6 +10,7 @@ namespace WinFormsRistorante
     public partial class FormAdmin : Form
     {
         private Ristorante r;
+        private Magazzino magazzino;
         private string path = "../../Ristorante.json";
 
         public FormAdmin()
@@ -17,6 +18,10 @@ namespace WinFormsRistorante
             InitializeComponent();
             CaricaRistorante();
             InizializzaDgvDipendenti();
+
+            // Inizializza il DataGridView del magazzino da Json dedicato
+            magazzino = Magazzino.GetData();
+            dgvMagazzino.DataSource = magazzino.Ingredienti;
         }
 
         private void CaricaRistorante()
@@ -131,6 +136,21 @@ namespace WinFormsRistorante
         private void FormAdmin_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void dgvMagazzino_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex >= 0)
+            {
+                if (dgvMagazzino.Columns[e.ColumnIndex].Name == "btAggiungi1")
+                {
+                    Ingrediente i = dgvMagazzino.Rows[e.RowIndex].DataBoundItem as Ingrediente;
+
+                    magazzino.Rifornisci(new Ingrediente(i.Nome, 1));
+                    dgvMagazzino.DataSource = null;
+                    dgvMagazzino.DataSource = magazzino.Ingredienti;
+                }
+            }
         }
     }
 }
